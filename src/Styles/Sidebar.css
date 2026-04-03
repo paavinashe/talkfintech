@@ -1,0 +1,99 @@
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  margin: 10px;
+  display: inline-flex;
+}
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  overflow-x: hidden;
+  transition: 0.5s;
+  background: #000;
+  border-top-right-radius: 12px;
+  font-size: 16px;
+  scrollbar-width: none !important;
+}
+.sidebar.open {
+  width: 315px;
+}
+.sidebar.closed{
+  width: 0px !important;
+}
+.highlighted {
+  background-color: green !important; 
+  color: #333; 
+}
+.menu-list {
+  height: auto;
+  padding: 5px 10px 30px 5px !important; 
+}
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 20px;
+  color: white;
+  background: black;
+}
+.sidebar ul {
+  list-style-type: none;
+  padding: 5px;
+  margin-top: 25px;
+  white-space: nowrap;
+}
+.sidebar ul li {
+  padding: 0px 0px 8px 10px;
+  text-decoration: none;
+  font-size: 16px;
+  color: white;
+  display: block;
+  transition: 0.3s;
+  text-transform: capitalize;
+  top: -10px;
+}
+.menu-list li{
+  color: black !important;
+}
+.menu-list a {
+  font-size: 16px;
+  font-weight: unset !important;
+  display: grid;
+  color: white !important;
+} 
+.sidebar a:hover{
+  color: #309b65 !important;
+}
+.MobileSearch {
+  display: flex !important;
+}
+.MobileResponsive {
+  display: block;
+}
+.search-comp-display {
+  display: none;
+}
+@media (max-width: 768px) {
+  .search-sub-comp1 {
+    display: block;
+  }
+  .search-comp-display {
+    display: block;
+    margin-top: 20px;
+    margin-left: 10px;
+  }
+  .search-data {
+    color: white !important;
+  }
+  .sidebar ul {
+    margin-top: 25px;
+  }
+}
+@media (min-width: 768px) {
+  .search-sub-comp1 {
+    display: none;
+  }
+}

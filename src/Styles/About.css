@@ -1,0 +1,72 @@
+.AboutInterviews {
+    margin: auto;
+    justify-content: space-around;
+    display: flex;
+}
+.AboutLogo {
+    align-items: center;
+    display: flex;
+}
+.card-img-top {
+    height: 335px;
+    object-fit: cover;
+}
+.box-Card2 {
+    width: 21rem;
+    margin-right: 10px;
+}
+.AboutInterviews {
+    margin-top: 50px;
+}
+@media (max-width: 767px) {
+  .AboutLogo {
+        margin-top: 50px !important;
+    }
+    .AboutInterviews {
+        display: grid;
+    }
+    .box-Card2 {
+        width: 94%;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        margin-top: 20px;
+    }
+    .AboutInterviews {
+        margin-top: 10px;
+    }
+}
+
+/* Krishna */
+.team-member-img{
+    border-radius: 10px;
+    object-fit: cover;
+    height: 335px;
+    width: 21rem;
+    /* margin-right: 20px; */
+}
+/* Medium screens (1024px and up) — 18rem */
+@media (min-width: 1024px) {
+  .team-member-img {
+    max-width: 18rem;
+  }
+}
+
+/* Large screens (1440px and up) — 21rem */
+@media (min-width: 1440px) {
+  .team-member-img {
+    max-width: 21rem;
+  }
+}
+@media (min-width:320px) {
+  .team-member-img {
+    max-width: 17rem;
+  }
+}
+@media (min-width:425px) {
+  .team-member-img {
+    max-width: 21rem;
+  }
+}
+
+/* Krishna */

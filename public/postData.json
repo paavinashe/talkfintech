@@ -1,0 +1,540 @@
+{
+    "quickBytePost": [
+        {
+            "id": 11061,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-14T06:30:00.000Z",
+            "banner_img": null,
+            "post_title": "Sensepass Integrates Amazon Pay To Expand Payment Option Range",
+            "post_content": "Sensepass, has announced the integration of Amazon Pay into its streamlined and convenient checkout process.",
+            "cat_slug": "quick-bytes",
+            "post_name": "sensepass-integrates-amazon-pay-to-expand-payment-option-range"
+        },
+        {
+            "id": 11054,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-08T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723109268412-Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs@3x.webp",
+            "post_title": "Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs",
+            "post_content": "Eventus partners with ANCORD to enhance trade surveillance and financial risk solutions in Brazil’s securities and commodities markets.",
+            "cat_slug": "quick-bytes",
+            "post_name": "eventus-teams-up-with-ancord-to-access-validus-for-their-trade-surveillance-needs"
+        },
+        {
+            "id": 11053,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-08T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723109358436-Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process@3x.webp",
+            "post_title": "Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process",
+            "post_content": "Zest AI launches Zest Protect, a fraud detection solution for swiftly and accurately identifying fraudulent activities during the loan decisioning process.",
+            "cat_slug": "quick-bytes",
+            "post_name": "zest-ai-introduces-new-fraud-detection-solution-for-the-loan-decisioning-process"
+        },
+        {
+            "id": 11052,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-07T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723014520162-Sapiens International Corp Selected By Rockford Mutual Insurance Company For Deploying Sapiens Reins@3x.webp",
+            "post_title": "Sapiens International Corp Selected By Rockford Mutual Insurance Company For Deploying Sapiens ReinsurancePro",
+            "post_content": "Sapiens International Corporation announced that Rockford Mutual Insurance Company has selected Sapiens ReinsurancePro.",
+            "cat_slug": "quick-bytes",
+            "post_name": "sapiens-international-corp-selected-by-rockford-mutual-insurance-company-for-deploying-sapiens-reinsurancepro"
+        },
+        {
+            "id": 11051,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-07T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723014704004-Leon Capital Group Partners With iCapital1 For Offering Alternative Investments@3x.webp",
+            "post_title": "Leon Capital Group Partners With iCapital1 For Offering Alternative Investments",
+            "post_content": "Leon Capital Group has partnered with iCapital1, a global fintech platform that provides access to alternative investments for the wealth management industry.",
+            "cat_slug": "quick-bytes",
+            "post_name": "leon-capital-group-partners-with-icapital1-for-offering-alternative-investments"
+        },
+        {
+            "id": 11050,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-07T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723014872285-Texans Credit Union Partners With Alkami Technology, Inc. For Launching A Direct Deposit Switching S@3x.webp",
+            "post_title": "Texans Credit Union Partners With Alkami Technology, Inc. For Launching A Direct Deposit Switching Solution",
+            "post_content": "Texans Credit Union partners with Alkami Technology to introduce Atomic Financial's direct deposit switching solution.",
+            "cat_slug": "quick-bytes",
+            "post_name": "texans-credit-union-partners-with-alkami-technology-inc-for-launching-a-direct-deposit-switching-solution"
+        }
+    ],
+    "latestMenuPost": {
+        "newsData": [
+            {
+                "id": 11037,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-08-01T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722513286981-Thredd and Zilchâs growth and renewed partnership demonstrate strength and future potential of finte.webp",
+                "post_title": "Thredd and Zilch’s growth and renewed partnership demonstrate strength and future potential of fintech",
+                "cat_slug": "news",
+                "post_name": "thredd-and-zilchs-growth-and-renewed-partnership-demonstrate-strength-and-future-potential-of-fintech"
+            },
+            {
+                "id": 11025,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-07-29T06:30:00.000Z",
+                "banner_img": "/uploads/2024/07/1722256981975-Artboard 4 copy 5-100.jpg",
+                "post_title": "ING appoints Daniele Tonella as chief technology officer and member of the Management Board Banking",
+                "cat_slug": "news",
+                "post_name": "ing-appoints-daniele-tonella-as-chief-technology-officer-and-member-of-the-management-board-banking"
+            },
+            {
+                "id": 10972,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-06-06T13:04:33.000Z",
+                "banner_img": "/uploads/2024/06/Sirion-Acquires-AI-Pioneer-Eigen-Technologies-to-Accelerate.webp",
+                "post_title": "Sirion Acquires AI Pioneer Eigen Technologies to Accelerate Document AI Capabilities",
+                "cat_slug": "news",
+                "post_name": "sirion-acquires-ai-pioneer-eigen-technologies-to-accelerate-document-ai-capabilities"
+            }
+        ],
+        "articleData": [
+            {
+                "id": 11049,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-08-06T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722935474878-SaaS in Financial Services@3x.webp",
+                "post_title": "SaaS in Financial Services: Key Drivers and Impacts",
+                "cat_slug": "featured",
+                "post_name": "saas-in-financial-services-key-drivers-and-impacts"
+            },
+            {
+                "id": 11045,
+                "post_author": "Aafreen Shaikh",
+                "post_date": "2024-08-05T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722848180026-Benefits of APIs in Fintech - Article image@3x.webp",
+                "post_title": "Benefits of APIs in Fintech",
+                "cat_slug": "featured",
+                "post_name": "benefits-of-apis-in-fintech"
+            },
+            {
+                "id": 11041,
+                "post_author": "Aafreen Shaikh",
+                "post_date": "2024-08-02T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722597317782-7 New-Age Fintech Business Models@2x.webp",
+                "post_title": "7 New-Age Fintech Business Models",
+                "cat_slug": "featured",
+                "post_name": "7-new-age-fintech-business-models"
+            }
+        ],
+        "quickByteData": [
+            {
+                "id": 11061,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-08-14T06:30:00.000Z",
+                "banner_img": null,
+                "post_title": "Sensepass Integrates Amazon Pay To Expand Payment Option Range",
+                "cat_slug": "quick-bytes",
+                "post_name": "sensepass-integrates-amazon-pay-to-expand-payment-option-range"
+            },
+            {
+                "id": 11054,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-08-08T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1723109268412-Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs@3x.webp",
+                "post_title": "Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs",
+                "cat_slug": "quick-bytes",
+                "post_name": "eventus-teams-up-with-ancord-to-access-validus-for-their-trade-surveillance-needs"
+            },
+            {
+                "id": 11053,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-08-08T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1723109358436-Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process@3x.webp",
+                "post_title": "Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process",
+                "cat_slug": "quick-bytes",
+                "post_name": "zest-ai-introduces-new-fraud-detection-solution-for-the-loan-decisioning-process"
+            }
+        ]
+    },
+    "articlePost": [
+        {
+            "id": 11049,
+            "post_author": "Apoorva Kasam",
+            "post_date": "2024-08-06T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1722935474878-SaaS in Financial Services@3x.webp",
+            "post_title": "SaaS in Financial Services: Key Drivers and Impacts",
+            "post_content": "To keep up with digital innovation, banks must evolve quickly. SaaS helps address these challenges, making financial services more flexible, scalable, and agile.",
+            "cat_slug": "featured",
+            "post_name": "saas-in-financial-services-key-drivers-and-impacts"
+        },
+        {
+            "id": 11045,
+            "post_author": "Aafreen Shaikh",
+            "post_date": "2024-08-05T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1722848180026-Benefits of APIs in Fintech - Article image@3x.webp",
+            "post_title": "Benefits of APIs in Fintech",
+            "post_content": "Discover the benefits of APIs in Fintech, from enhancing customer experience to driving innovation. Learn how APIs can transform financial services.",
+            "cat_slug": "featured",
+            "post_name": "benefits-of-apis-in-fintech"
+        },
+        {
+            "id": 11041,
+            "post_author": "Aafreen Shaikh",
+            "post_date": "2024-08-02T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1722597317782-7 New-Age Fintech Business Models@2x.webp",
+            "post_title": "7 New-Age Fintech Business Models",
+            "post_content": "Discover various FinTech business models that are driving growth. Learn how each model can drive innovation and success in the financial sector.",
+            "cat_slug": "featured",
+            "post_name": "7-new-age-fintech-business-models"
+        },
+        {
+            "id": 11035,
+            "post_author": "Aafreen Shaikh",
+            "post_date": "2024-08-01T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1722511358579-Role of Smart Contracts in Enabling FinTech Transformation .webp",
+            "post_title": "Role of Smart Contracts in Enabling FinTech Transformation",
+            "post_content": "Discover how smart contracts are driving FinTech transformation. Learn their crucial role in enhancing transparency, efficiency, and security.",
+            "cat_slug": "featured",
+            "post_name": "role-of-smart-contracts-in-enabling-fintech-transformation"
+        },
+        {
+            "id": 11021,
+            "post_author": "Apoorva Kasam",
+            "post_date": "2024-07-29T06:30:00.000Z",
+            "banner_img": "/uploads/2024/07/1722253123825-What to Consider When Choosing a FinTech Business Model@2x.webp",
+            "post_title": "What to Consider When Choosing a FinTech Business Model",
+            "post_content": "Traditional financial services are inflexible. FinTechs have no choice but to have solid business models that let customers manage their finances cost-effectively.",
+            "cat_slug": "featured",
+            "post_name": "what-to-consider-when-choosing-a-fintech-business-model"
+        },
+        {
+            "id": 11017,
+            "post_author": "Swapnil Mishra",
+            "post_date": "2024-07-27T06:30:00.000Z",
+            "banner_img": "/uploads/2024/07/1722011915311-Strtegic plan.jpg",
+            "post_title": "Unicon Announces Strategic",
+            "post_content": "demotest",
+            "cat_slug": "featured",
+            "post_name": "unicon-announces-strategic"
+        }
+    ],
+    "interviewPost": [
+        {
+            "id": 10979,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-07T12:45:00.000Z",
+            "banner_img": "/uploads/2024/06/Nium-Partners-With-BS2-To-Reduce-Foreign-Exchange-Costs-And-Facilitate-Real-Time-Payouts.webp",
+            "post_title": "Nium Partners With BS2 To Reduce Foreign Exchange Costs And Facilitate Real-Time Payouts",
+            "post_content": "Nium, has partnered with BS2, a digital bank in Brazil that specializes in fintech solutions for businesses.",
+            "cat_slug": "interview",
+            "post_name": "nium-partners-with-bs2-to-reduce-foreign-exchange-costs-and-facilitate-real-time-payouts"
+        },
+        {
+            "id": 10247,
+            "post_author": "Apoorva Kasam",
+            "post_date": "2024-04-18T04:46:59.000Z",
+            "banner_img": "/uploads/2024/04/What-is-a-FinTech-Stack.webp",
+            "post_title": "What is a FinTech Stack?",
+            "post_content": "Opting for a well-suited FinTech stack empowers FinTech firms to integrate robust tools to simplify workflows, track data, and mitigate risks.",
+            "cat_slug": "interview",
+            "post_name": "what-is-a-fintech-stack"
+        },
+        {
+            "id": 9448,
+            "post_author": "Apoorva Kasam",
+            "post_date": "2024-02-22T02:29:24.000Z",
+            "banner_img": "/uploads/2024/02/What-is-Decentralized-Finance-DeFi.webp",
+            "post_title": "What is Decentralized Finance (DeFi)?",
+            "post_content": "DeFi represents a system of financial services built on decentralized and open source Blockchain. There are no intermediaries to facilitate transactions.",
+            "cat_slug": "interview",
+            "post_name": "what-is-decentralized-finance-defi"
+        },
+        {
+            "id": 8426,
+            "post_author": "Anushree Bhattacharya",
+            "post_date": "2023-12-22T05:33:07.000Z",
+            "banner_img": "/uploads/2023/12/Financial-Fraud-Predictions-and-Mitigation-for-2024.webp",
+            "post_title": "Financial Fraud Predictions and Mitigation for 2024",
+            "post_content": "Stay watchful! Financial crime will increase with ongoing digital businesses in 2024. The focus will be on security technology developments to mitigate fraud.",
+            "cat_slug": "interview",
+            "post_name": "financial-fraud-predictions-and-mitigation-for-2024"
+        },
+        {
+            "id": 208,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2023-01-09T08:18:46.000Z",
+            "banner_img": "/uploads/2023/01/Jack-Ma-will-relinquish-control-of-the-FinTech-Titan-Ant-Group.webp",
+            "post_title": "Jack Ma will relinquish control of the FinTech Titan Ant Group",
+            "post_content": "Jack Ma, the billionaire founder of Ant Group, will relinquish control of the Chinese FinTech behemoth following a regulatory crackdown.",
+            "cat_slug": "interview",
+            "post_name": "jack-ma-will-relinquish-control-of-the-fintech-titan-ant-group"
+        },
+        {
+            "id": 166,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2023-01-06T07:32:32.000Z",
+            "banner_img": "/uploads/2023/01/The-Kessler-Group-Rebrands-as-Onboard-Partners.webp",
+            "post_title": "The Kessler Group Rebrands as Onboard Partners",
+            "post_content": "The Kessler Group has rebranded to Onboard Partners. The company has a lot of experience with financial markets.",
+            "cat_slug": "interview",
+            "post_name": "the-kessler-group-rebrands-as-onboard-partners"
+        }
+    ],
+    "leadershipPost": {
+        "podcastData": [
+            {
+                "id": 7204,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2023-11-01T09:47:00.000Z",
+                "banner_img": "/uploads/2023/11/Technology-Trends-and-Modernisation-in-Financial-Service.webp",
+                "post_title": "Technology Trends and Modernisation in Financial Services",
+                "cat_slug": "podcasts",
+                "post_name": "technology-trends-and-modernisation-in-financial-services"
+            },
+            {
+                "id": 2058,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2023-03-29T09:13:59.000Z",
+                "banner_img": "/uploads/2023/03/Deriving-value-from-Metaverse.webp",
+                "post_title": "Deriving value from Metaverse",
+                "cat_slug": "podcasts",
+                "post_name": "deriving-value-from-metaverse"
+            }
+        ],
+        "inteviewData": [
+            {
+                "id": 10979,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-06-07T12:45:00.000Z",
+                "banner_img": "/uploads/2024/06/Nium-Partners-With-BS2-To-Reduce-Foreign-Exchange-Costs-And-Facilitate-Real-Time-Payouts.webp",
+                "post_title": "Nium Partners With BS2 To Reduce Foreign Exchange Costs And Facilitate Real-Time Payouts",
+                "cat_slug": "interview",
+                "post_name": "nium-partners-with-bs2-to-reduce-foreign-exchange-costs-and-facilitate-real-time-payouts"
+            },
+            {
+                "id": 10247,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-04-18T04:46:59.000Z",
+                "banner_img": "/uploads/2024/04/What-is-a-FinTech-Stack.webp",
+                "post_title": "What is a FinTech Stack?",
+                "cat_slug": "interview",
+                "post_name": "what-is-a-fintech-stack"
+            },
+            {
+                "id": 9448,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-02-22T02:29:24.000Z",
+                "banner_img": "/uploads/2024/02/What-is-Decentralized-Finance-DeFi.webp",
+                "post_title": "What is Decentralized Finance (DeFi)?",
+                "cat_slug": "interview",
+                "post_name": "what-is-decentralized-finance-defi"
+            }
+        ],
+        "guestPostData": [
+            {
+                "id": 1726,
+                "post_author": "Daniel Mayo",
+                "post_date": "2023-03-16T09:32:29.000Z",
+                "banner_img": "/uploads/2023/03/At-the-Core-The-Evolution-of-Technology-Architecture-for-Retail-Banks.webp",
+                "post_title": "At the Core: The Evolution of Technology Architecture for Retail Banks",
+                "cat_slug": "guest-author",
+                "post_name": "evolution-of-technology-architecture-for-retail-banks"
+            }
+        ]
+    },
+    "featuredPost": {
+        "articleData": [
+            {
+                "id": 11049,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-08-06T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722935474878-SaaS in Financial Services@3x.webp",
+                "post_title": "SaaS in Financial Services: Key Drivers and Impacts",
+                "cat_slug": "featured",
+                "post_name": "saas-in-financial-services-key-drivers-and-impacts"
+            },
+            {
+                "id": 11045,
+                "post_author": "Aafreen Shaikh",
+                "post_date": "2024-08-05T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722848180026-Benefits of APIs in Fintech - Article image@3x.webp",
+                "post_title": "Benefits of APIs in Fintech",
+                "cat_slug": "featured",
+                "post_name": "benefits-of-apis-in-fintech"
+            },
+            {
+                "id": 11041,
+                "post_author": "Aafreen Shaikh",
+                "post_date": "2024-08-02T06:30:00.000Z",
+                "banner_img": "/uploads/2024/08/1722597317782-7 New-Age Fintech Business Models@2x.webp",
+                "post_title": "7 New-Age Fintech Business Models",
+                "cat_slug": "featured",
+                "post_name": "7-new-age-fintech-business-models"
+            }
+        ],
+        "futureReadyData": [
+            {
+                "id": 11027,
+                "post_author": "TalkFintech Bureau",
+                "post_date": "2024-07-30T06:30:00.000Z",
+                "banner_img": "/uploads/2024/07/1722329356353-AppBrilliance Offers Real Time Payments Through Its Advanced Money API@3x.webp",
+                "post_title": "AppBrilliance Offers Real Time Payments Through Its Advanced Money API",
+                "cat_slug": "future-ready",
+                "post_name": "appbrilliance-offers-real-time-payments-through-its-advanced-money-api"
+            }
+        ],
+        "learningData": [
+            {
+                "id": 10881,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-06-03T13:18:40.000Z",
+                "banner_img": "/uploads/2024/06/What-is-Web-3-in-Banking.webp",
+                "post_title": "What is Web 3 in Banking?",
+                "cat_slug": "learning-center",
+                "post_name": "what-is-web-3-in-banking"
+            },
+            {
+                "id": 10823,
+                "post_author": "Aafreen Shaikh",
+                "post_date": "2024-05-30T11:42:33.000Z",
+                "banner_img": "/uploads/2024/05/Benefits-and-Use-Cases-of-InsurTech.webp",
+                "post_title": "Benefits and Use Cases of InsurTech",
+                "cat_slug": "learning-center",
+                "post_name": "benefits-and-use-cases-of-insurtech"
+            },
+            {
+                "id": 10268,
+                "post_author": "Apoorva Kasam",
+                "post_date": "2024-04-19T05:15:02.000Z",
+                "banner_img": "/uploads/2024/04/What-is-Biometrics-in-Banking.webp",
+                "post_title": "What is Biometrics in Banking?",
+                "cat_slug": "learning-center",
+                "post_name": "what-is-biometrics-in-banking"
+            }
+        ]
+    },
+    "popularPost": [
+        {
+            "id": 10977,
+            "post_count": 2,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-07T12:44:28.000Z",
+            "banner_img": "/uploads/2024/06/Alogent-Introduces-AccuAccount-V24.0-To-Improve-Compliance-and-Protect-Documentation.webp",
+            "post_title": "Alogent Introduces AccuAccount V24.0 To Improve Compliance and Protect Documentation",
+            "post_content": "Alogent, a provider of software solutions for the banking and financial services industry, has unveiled AccuAccount v24.0.",
+            "cat_slug": "quick-bytes",
+            "post_name": "alogent-introduces-accuaccount-v24-0-to-improve-compliance-and-protect-documentation"
+        },
+        {
+            "id": 10986,
+            "post_count": 1,
+            "post_author": "Apoorva Kasam",
+            "post_date": "2024-06-07T12:29:19.000Z",
+            "banner_img": "/uploads/2024/06/Cross-Platform-eWallet-Apps-Future-of-FinTech.webp",
+            "post_title": "Cross Platform eWallet Apps-Future of FinTech?",
+            "post_content": "Cross platform eWallets bridge the gap between traditional and fast-paced digital services. Offering users a secure way to handle financial transactions.",
+            "cat_slug": "featured",
+            "post_name": "cross-platform-ewallet-apps-future-of-fintech"
+        },
+        {
+            "id": 10944,
+            "post_count": 1,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-06T11:46:22.000Z",
+            "banner_img": "/uploads/2024/06/Sumsub-Joins-Mastercard-Engage-Partner-Program-Focused-On-Digital-First-Solutions.webp",
+            "post_title": "Sumsub Joins Mastercard Engage Partner Program Focused On Digital First Solutions",
+            "post_content": "Sumsub, a full-cycle verification platform, has joined the Mastercard Engage Partner Program as a technological partner focused on Digital First solutions.",
+            "cat_slug": "quick-bytes",
+            "post_name": "sumsub-joins-mastercard-engage-partner-program-focused-on-digital-first-solutions"
+        },
+        {
+            "id": 10927,
+            "post_count": 1,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-05T09:59:55.000Z",
+            "banner_img": "/uploads/2024/06/Credit-Key-Introduces-Enterprise-Net-Terms-For-Improving-Payment-Accessibility.webp",
+            "post_title": "Credit Key Introduces Enterprise Net Terms For Improving Payment Accessibility",
+            "post_content": "Credit Key, a company that offers immediate financing and adaptable payment options for B2B transactions, has introduced Enterprise Net Terms.",
+            "cat_slug": "quick-bytes",
+            "post_name": "credit-key-introduces-enterprise-net-terms-for-improving-payment-accessibility"
+        }
+    ],
+    "latestNewsPost": [
+        {
+            "id": 11037,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-01T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1722513286981-Thredd and Zilchâs growth and renewed partnership demonstrate strength and future potential of finte.webp",
+            "post_title": "Thredd and Zilch’s growth and renewed partnership demonstrate strength and future potential of fintech",
+            "post_content": "Thredd reports growth in fintech-led digital payments and renews its partnership with Zilch, the world’s first ad-subsidised payments network (ASPN).",
+            "cat_slug": "news",
+            "post_name": "thredd-and-zilchs-growth-and-renewed-partnership-demonstrate-strength-and-future-potential-of-fintech"
+        },
+        {
+            "id": 11025,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-07-29T06:30:00.000Z",
+            "banner_img": "/uploads/2024/07/1722256981975-Artboard 4 copy 5-100.jpg",
+            "post_title": "ING appoints Daniele Tonella as chief technology officer and member of the Management Board Banking",
+            "post_content": "ING appoints Daniele Tonella as CTO and Management Board Banking member, effective August 5, 2024, succeeding Marnix van Stiphout, who served ad interim.",
+            "cat_slug": "news",
+            "post_name": "ing-appoints-daniele-tonella-as-chief-technology-officer-and-member-of-the-management-board-banking"
+        },
+        {
+            "id": 10972,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-06T13:04:33.000Z",
+            "banner_img": "/uploads/2024/06/Sirion-Acquires-AI-Pioneer-Eigen-Technologies-to-Accelerate.webp",
+            "post_title": "Sirion Acquires AI Pioneer Eigen Technologies to Accelerate Document AI Capabilities",
+            "post_content": "Sirion, the category leader in AI-native contract lifecycle management (CLM) is excited to announce the acquisition of Eigen Technologies.",
+            "cat_slug": "news",
+            "post_name": "sirion-acquires-ai-pioneer-eigen-technologies-to-accelerate-document-ai-capabilities"
+        },
+        {
+            "id": 10962,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-06-06T12:09:48.000Z",
+            "banner_img": "/uploads/2024/06/Sompo-names-Thomas-Leone-new-Chief-Investment-Officer-1.webp",
+            "post_title": "Sompo names Thomas Leone new Chief Investment Officer",
+            "post_content": "Sompo, today announced the appointment of Thomas (Tom) Leone as Chief Investment Officer, effective October 1, 2024.",
+            "cat_slug": "news",
+            "post_name": "sompo-names-thomas-leone-new-chief-investment-officer"
+        }
+    ],
+    "latestPost": [
+        {
+            "id": 11061,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-14T06:30:00.000Z",
+            "banner_img": null,
+            "post_title": "Sensepass Integrates Amazon Pay To Expand Payment Option Range",
+            "post_content": "Sensepass, has announced the integration of Amazon Pay into its streamlined and convenient checkout process.",
+            "cat_slug": "quick-bytes",
+            "post_name": "sensepass-integrates-amazon-pay-to-expand-payment-option-range"
+        },
+        {
+            "id": 11054,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-08T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723109268412-Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs@3x.webp",
+            "post_title": "Eventus Teams Up With ANCORD To Access Validus For Their Trade Surveillance Needs",
+            "post_content": "Eventus partners with ANCORD to enhance trade surveillance and financial risk solutions in Brazil’s securities and commodities markets.",
+            "cat_slug": "quick-bytes",
+            "post_name": "eventus-teams-up-with-ancord-to-access-validus-for-their-trade-surveillance-needs"
+        },
+        {
+            "id": 11053,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-08T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723109358436-Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process@3x.webp",
+            "post_title": "Zest AI Introduces New Fraud Detection Solution For The Loan Decisioning Process",
+            "post_content": "Zest AI launches Zest Protect, a fraud detection solution for swiftly and accurately identifying fraudulent activities during the loan decisioning process.",
+            "cat_slug": "quick-bytes",
+            "post_name": "zest-ai-introduces-new-fraud-detection-solution-for-the-loan-decisioning-process"
+        },
+        {
+            "id": 11052,
+            "post_author": "TalkFintech Bureau",
+            "post_date": "2024-08-07T06:30:00.000Z",
+            "banner_img": "/uploads/2024/08/1723014520162-Sapiens International Corp Selected By Rockford Mutual Insurance Company For Deploying Sapiens Reins@3x.webp",
+            "post_title": "Sapiens International Corp Selected By Rockford Mutual Insurance Company For Deploying Sapiens ReinsurancePro",
+            "post_content": "Sapiens International Corporation announced that Rockford Mutual Insurance Company has selected Sapiens ReinsurancePro.",
+            "cat_slug": "quick-bytes",
+            "post_name": "sapiens-international-corp-selected-by-rockford-mutual-insurance-company-for-deploying-sapiens-reinsurancepro"
+        }
+    ]
+}
